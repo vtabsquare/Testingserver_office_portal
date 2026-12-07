@@ -1,0 +1,72 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# secrets and tokens
+*.env
+.env
+id.env
+/backend/id.env
+/backend/*.env
+/backend/*.json
+/backend/storage/*.json
+/backend/Googlemeet token.json
+/backend/storage/*
+/.env.local
+/.env.*.local
+
+# Supabase migration (Dec 2026): DB connection strings, data dumps and .env backups
+/backend/.migration.env
+/migration_backup/
+
+# Python caches and token database
+*.pyc
+__pycache__/
+backend/__pycache__/
+backend/google_tokens.db
+backend/_data/*.json
+# All environment files
+.env.*
+**/.env.*
+.env.production
+.env.development
+
+# Database files and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.sql.gz
+
+# Supabase migration backups
+migration_backup/
+**/migration_backup/
+
+# Local Claude configuration
+.claude/
+
+# Private authentication tokens
+token.json
+credentials.json
